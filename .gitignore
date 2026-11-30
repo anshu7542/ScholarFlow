@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Uploaded documents and private data
+uploads/
+storage/
+
+# Logs and system files
+*.log
+.DS_Store
+EOF
